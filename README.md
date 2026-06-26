@@ -34,9 +34,8 @@ The landing page is broken down into structured sections designed to guide a hir
 
 ## 📸 Visual Previews
 
-| 💻 Desktop Layout | 📱 Mobile Optimization |
-| :---: | :---: |
-| <img src="PASTE_DESKTOP_SCREENSHOT_URL" width="480px" alt="Desktop Home Preview"> | 
+<img width="1920" height="7631" alt="screencapture-localhost-5173-2026-06-26-12_05_23" src="https://github.com/user-attachments/assets/0797b796-8f8d-412f-925c-7b008a410af6" />
+
 
 ---
 
